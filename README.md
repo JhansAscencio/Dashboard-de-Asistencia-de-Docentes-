@@ -14,7 +14,8 @@ Dashboard interactivo en Power BI para analizar la asistencia de docentes en la 
 
 📸 **Evidencias**  
 Vista principal del dashboard:  
-![alt text](image.png)
+<img width="1360" height="771" alt="image" src="https://github.com/user-attachments/assets/75423940-ae75-48ba-9c3b-6ed67487e0cc" />
+
 
 
 👨‍💻 **Autor:** Jhans Anderson Ascencio Molleda
