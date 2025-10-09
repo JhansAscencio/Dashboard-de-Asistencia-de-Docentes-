@@ -24,9 +24,8 @@ El objetivo principal es monitorear el cumplimiento laboral, identificar patrone
 
 - Comparativa por turno: el turno mañana/tarde mostró la mayor asistencia, mientras que el turno tarde registró más tardanzas.
 
-Recuento individual de desempeño por cada trabajador, permitiendo detectar los casos con mayor número de tardanzas o ausencias.
 📸 **Evidencias**  
-Vista principal del dashboard:  
+
 <img width="1360" height="771" alt="image" src="https://github.com/user-attachments/assets/75423940-ae75-48ba-9c3b-6ed67487e0cc" />
 
 
